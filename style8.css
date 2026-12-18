@@ -1,0 +1,390 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 15px; 
+}
+.card {
+    background-color:rgb(255, 248, 245);
+    padding: 20px;
+    border: 1px solid rgb(229, 199, 210);
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(183, 106, 140, 0.2);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px 12px;
+    border: none;
+}
+th {
+    background-color: rgb(183, 106, 140); color: white;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+.gallery {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.gallery img {
+    width: 100%;
+    height: auto;
+    border: 6px solid rgb(183, 106, 140);
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color:rgb(183, 106, 140);
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    z-index: 1000;
+}
+.back-to-top:hover {
+ background-color: rgb(237, 181, 204);
+}
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+body {
+    overflow-x: hidden;
+    padding-top: 80px;
+font-family: Arial, sans-serif; background-color: rgb(237, 181, 204); color: rgb(183, 106, 140);
+}
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+   background-color: rgb(255, 248, 245);
+    border-bottom: 1px solid rgb(229, 199, 210);
+   box-shadow: 0 8px 20px rgba(183, 106, 140, 0.2);
+    z-index: 1000;
+}
+.header-container {
+    max-width: 900px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+   justify-content: center; flex-direction: column; gap: 6px;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.site-header a {
+    color: rgb(183, 106, 140);
+    text-decoration: none;
+    padding: 8px;
+}
+.site-header a:hover {
+    background-color: #eee;
+}
+.logo {
+    font-weight: bold;
+}
+section.container {
+    padding: 50px 20px;
+}
+section:nth-of-type(odd) {
+    background-color: rgb(255, 248, 245);
+}
+section:nth-of-type(even) {
+   background-color: rgb(255, 248, 245);
+}
+h2 {
+    margin-bottom: 20px;
+}
+footer {
+    padding: 30px 80px;
+    text-align: center;
+   background-color: rgb(183, 106, 140);
+    color: white;
+}
+.card {
+    position: relative;
+}
+.badge {
+    position: absolute;
+    top: -10px;
+    right: 15px;
+   background-color: rgb(183, 106, 140);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(183, 106, 140, 0.2);
+}
+aside {
+   background-color: rgb(237, 181, 204);
+   border-left: 4px solid rgb(183, 106, 140);
+    padding: 15px 20px;
+    font-style: italic;
+}
+#feedback form {
+    display: block;
+    box-sizing: border-box;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+    background: rgb(255, 248, 245);
+  border: 1px solid rgb(229, 199, 210);
+    border-radius: 12px;
+   box-shadow: 0 8px 20px rgba(183, 106, 140, 0.2);
+}
+#feedback label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+#feedback input[type="text"],
+#feedback input[type="email"],
+#feedback select,
+#feedback textarea {
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 10px;
+    border: 1px solid rgb(229, 199, 210);
+    border-radius: 8px;
+    font: inherit;
+}
+
+#feedback fieldset {
+    margin: 0 0 16px;
+}
+
+#feedback input[type="radio"] + label,
+#feedback input[type="checkbox"] + label{
+    display: inline;
+}
+
+#feedback button[type="submit"] {
+    display: block;
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: rgb(183, 106, 140);
+     color: #fff;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s;
+} 
+
+#feedback button[type="submit"]:hover {
+background-image: linear-gradient(to right, rgb(183, 106, 140), rgb(237, 181, 204));
+}
+#feedback :is(input, select, textarea, button):focus {
+   outline: 2px solid rgb(183, 106, 140);
+    outline-offset: 2px;
+}
+#hero {
+     padding: 32px 20px; max-width: 900px; margin: 0 auto;
+    background: linear-gradient(135deg, rgb(183, 106, 140), rgb(237, 181, 204));
+     color: #fff;
+}
+
+#hero h1 {
+    margin: 0; text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+.card {
+   background: radial-gradient(circle at top left, rgb(255, 248, 245), rgb(229, 199, 210));
+   box-shadow:
+              0 8px 20px rgba(183, 106, 140, 0.2);
+}
+
+#feedback button[type="submit"] {
+   background-image: linear-gradient(to right, rgb(237, 181, 204), rgb(183, 106, 140));
+    border: none;
+    border-radius: 8px;
+}
+
+#feedback input[type="text"],
+#feedback input[type="email"],
+#feedback textarea {
+   box-shadow: inset 0 2px 4px rgba(183, 106, 140, 0.2);
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    transition: transform 0.4s ease-out;
+}
+
+#gallery .gallery-item img:hover {
+    transform: scale(1.08);
+}
+#gallery .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%,160px), 1fr));
+    gap: 12px;
+}
+
+#gallery .gallery-item img {
+    width: 100%;
+    height: auto;
+}
+header nav a {
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+header nav a:hover {
+color: rgb(183, 106, 140);
+    text-shadow: 0 0 8px rgba(183, 106, 140, 0.5);
+}
+
+#feedback button[type="submit"],
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#feedback button[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(183, 106, 140, 0.4);
+}
+
+#feedback button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+.card:hover {
+    transform: translateY(-6px) scale(1.015);
+    box-shadow: 0 20px 25px -5px rgba(183, 106, 140, 0.3);
+}
+
+.back-to-top {
+    transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+background-color: rgb(237, 181, 204);
+}
+@media screen and (max-width: 1024px) {
+    #gallery .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section.container {
+        padding: 36px 20px;
+    }
+
+    #hero h1 {
+        font-size: 1.75rem;
+    }
+}
+@media screen and (max-width: 768px) {
+    .site-header {
+        height: 112px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+    }
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+    body {
+        padding-top: 112px;
+    }
+
+    html {
+        scroll-padding-top: 120px;
+    }
+
+    #gallery .gallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .card {
+        width: 100%;
+        margin-inline: auto;
+        margin-bottom: 16px;
+    }
+    #feedback form {
+        width: 100%;
+        padding: 16px;
+    }
+    #feedback fieldset {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 8px;
+        min-width: 0;
+        padding: 8px;
+    }
+    .site-header a,
+    #feedback button[type="submit"],
+    .back-to-top {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+    }
+}
+@media screen and (max-width: 480px){
+    #hero  h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px
+    }
+
+    .back-to-top {
+        width: 44px;
+        height: 44px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 22px;
+        border: 2px solid transparent;
+        background-clip: padding-box;
+    }
+
+    .badge {
+        position: static; 
+        display: inline-block;
+        margin-bottom: 8px;
+    }
+}
+#gallery img[src="IMG_6905.jpeg"],
+#gallery img[src="IMG_1088.jpeg"] {
+    height: 100%;
+    object-fit: fill;
+}
